@@ -52,5 +52,5 @@ These services have their own privacy policies and data-handling practices.
 
 For questions about this privacy policy, contact:
 
-**Collectify Support:** [[Dedicated Collectify support email coming soon]]
+**Collectify Support:** [[collectifydev@gmail.com]]
 
