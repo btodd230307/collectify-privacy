@@ -42,12 +42,16 @@ Collectify does not require users to submit personal information to create an ac
 
 ## 8. Third-Party Services
 
-Collectify uses:
-- Render for hosting its price-estimate server.
-- SerpApi for retrieving shopping search results.
+Collectify uses the following third-party services to provide price-estimation features:
 
-These services have their own privacy policies and data-handling practices.
+- **Render:** Hosts Collectify's price-estimate server.
+- **SerpApi:** Processes shopping searches to retrieve product listings and pricing information.
 
+When you use the price-estimate feature, the product name or search query you enter is sent to Collectify's server hosted by Render, which forwards the query to SerpApi to retrieve shopping results.
+
+According to SerpApi's privacy policy, search data is retained for 31 days after a search is completed and then automatically deleted under its standard retention policy.
+
+Render and SerpApi may process technical information as part of providing their services. Each provider has its own privacy policy and data-handling practices. Please review their policies for more information.
 ## 9. Contact
 
 For questions about this privacy policy, contact:
